@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M3U Android by Urushihara v1.0.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>M3U Android by Urushihara v1.0.0</h1>
+  <button id="update" type="button">更新</button>
+</header>
+<main>
+  <button id="search" type="button">探す</button>
+  <p id="status" role="status"></p>
+  <section id="error" role="alert" hidden>
+    <pre id="errorText"></pre>
+    <div><button id="errorCopy" type="button">エラーをコピー</button><button id="errorClose" type="button">閉じる</button></div>
+  </section>
+  <ul id="list"></ul>
+  <div id="more"></div>
+</main>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
